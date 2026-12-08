@@ -1,0 +1,12 @@
+# 编译产物
+classes/
+apriori-spark-1.0.jar
+
+# 运行时输出（脚本会重新生成）
+results/spark_raw/
+
+# 抓取缓存（可由 crawl_xkcd_blog.py 重建）
+data/html/
+
+# Python 缓存
+__pycache__/
